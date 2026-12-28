@@ -380,7 +380,7 @@ AI agents for SOC alert triage, investigation, and incident response.
 - **[AI-SOC-Agent](https://github.com/M507/ai-soc-agent)** 🟢 — Black Hat 2025 MCP server exposing security-investigation tools (ELK, IRIS). *(★ 45 · updated 2025-12-28)*
 - **[soctalk](https://github.com/soctalk/soctalk)** 🟢 — LangGraph SOC automation agent with MCP integrations for Wazuh, Cortex, TheHive, and MISP plus mock-agent test lab. *(★ 71 · updated 2026-07-26)*
   - **Related:** [SigmaOptimizer](https://github.com/YusukeJustinNakajima/SigmaOptimizer)
-- **[Vigil SOC](https://github.com/Vigil-SOC/vigil)** 🟢 — Open-source AI SOC with readable Python agents, Markdown playbooks, and MCP integrations for triage, investigation, hunting, response, reporting, and forensics. *(Vigil SOC)* *(★ 219 · updated 2026-07-24)*
+- **[Vigil SOC](https://github.com/Vigil-SOC/vigil)** 🟢 — Open-source AI SOC with readable Python agents, Markdown playbooks, and MCP integrations for triage, investigation, hunting, response, reporting, and forensics. *(Vigil SOC)* *(★ 890 · updated 2026-12-26)*
   - **Related:** [soctalk](https://github.com/soctalk/soctalk)
 - **[agentic-soc-platform](https://github.com/FunnyWolf/agentic-soc-platform)** 🟢 — Agentic SOC platform (LangGraph/Dify) with local-LLM support. *(★ 965 · updated 2026-07-24)*
 - **[SigmAIQ](https://github.com/AttackIQ/SigmAIQ)** 🟢⚠️ — pySigma wrapper and LangChain toolkit for automatic Sigma rule creation and translation; LGPL-2.1 licensed. *(AttackIQ)* *(★ 97 · updated 2025-11-03)*
